@@ -17,3 +17,5 @@
 [4. Динамический массив чётных чисел](./04_dynamic_array/README.md)
 
 [5. Безопасный перевод строки в int](./05_str_to_int/README.md)
+
+[6. Шифр Цезаря](./06_caesar/README.md)
