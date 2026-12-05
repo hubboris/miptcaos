@@ -62,6 +62,8 @@ git push origin main
 
 ### [Задание 4. Указатели, динамическая память, C-строки (23:59 10 декабря 2026 года)](hw/lab04/README.md)
 
+### [Задание 5. Ассемблер x86 (23:59 13 декабря 2026 года)](hw/lab05/README.md)
+
 ## Quizzes
 
 [Quiz 1 (23:59 16 октября 2026 года)](https://forms.gle/Aoo61yMoQTFwqnZP7)
